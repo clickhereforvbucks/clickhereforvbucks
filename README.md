@@ -4,7 +4,7 @@ hello I am snoodle.doodle / female but I go by any pronouns it doesn't matter / 
 
 i think you've seen me around place to place but I mostly draw or on other socials.
 
-check out my website!
+check out my website! and feel free to interact with me, i will not bite
 
 <a href="https://snoodledoodleshumblehome.straw.page/">
    <img src="https://i.postimg.cc/jqfPcxWG/button-(1).png"/>
